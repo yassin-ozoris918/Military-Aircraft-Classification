@@ -1,0 +1,10 @@
+# Dataset
+Military_project_data/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+.venv/
